@@ -1,14 +1,13 @@
 ## 💡 Solution Overview
 
-> _Summarise how your project solves the problem using technology/design._
+> This uses ML to map gestures which are recorded using a variety of sensors to a word, phrase, or letter.
 
 ---
 
 ## 🛠️ Skills Applied
 
-> _List the key skills you applied in this project:_
 - Electronics
-- Coding (Arduino/Python/etc.)
+- Coding - Arduino, Python
 - CAD Design
 - Fabrication
 - 3D Printing
