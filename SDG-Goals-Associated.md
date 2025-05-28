@@ -1,4 +1,4 @@
-## 🌍 SDG Goal (If Applicable)
+## 🌍 SDG Goal
 
 > This project aligns with SDG 10: Reduced Inequalities.
 
