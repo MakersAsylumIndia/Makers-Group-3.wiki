@@ -12,5 +12,3 @@
 - Fabrication
 - 3D Printing
 - Research
-
----
